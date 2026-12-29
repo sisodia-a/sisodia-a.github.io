@@ -9,6 +9,8 @@ redirect_from:
 
 I am an Assistant Professor of Marketing at the Daniels School of Business, Purdue University. My research focuses on developing interpretable machine learning methods for marketing. I study how to uncover product characteristics from image and audio data, with applications to conjoint analysis, demand estimation, and branding. I also examine consumer privacy, illicit economic behavior, and personalization effectiveness.
 
+**[Curriculum Vitae (PDF)](/files/AnkitSisodia_Jan2027.pdf)** — Updated January 2027
+
 ## Publications
 
 1. _Generative Interpretable Visual Design: Using Disentanglement for Visual Conjoint Analysis_ (with [Alex Burnap](https://som.yale.edu/faculty-research/faculty-directory/alex-burnap) and [Vineet Kumar](https://vineetkumars.github.io/)), [Journal of Marketing Research](https://doi.org/10.1177/00222437241276736) (2025) <a href="files/GenerativeInterpretableVisualDesign.pdf">[PDF]</a>
