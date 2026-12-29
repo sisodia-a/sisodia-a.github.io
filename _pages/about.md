@@ -32,5 +32,5 @@ I am an Assistant Professor of Marketing at the Daniels School of Business, Purd
 
 ## Works in Progress
 
-1. _Economic Value of Visual Product Characteristics_ (with [Vineet Kumar](https://som.yale.edu/faculty-research/faculty-directory/vineet-kumar))  
+1. _Economic Value of Visual Product Characteristics_ (with [Vineet Kumar](https://vineetkumars.github.io/))  
     - Winner, 2023 ISMS Doctoral Dissertation Proposal Competition
