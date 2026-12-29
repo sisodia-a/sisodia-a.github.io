@@ -12,7 +12,7 @@ title                    : "Ankit Sisodia | Assistant Professor of Marketing"
 title_separator          : "-"
 name                     : &name "Ankit Sisodia"
 description              : &description "Assistant Professor of Marketing, Purdue University"
-url                      : https://sisodia-a.github.io/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://sisodia-a.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "https://github.com/sisodia-a.github.io"
 
