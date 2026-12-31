@@ -21,7 +21,7 @@ I am an Assistant Professor of Marketing at the Daniels School of Business, Purd
 
 ## Working Papers
 
-1.  _Market Structure Mapping with Visual Characteristics_ (with [Vineet Kumar](https://vineetkumars.github.io/)), [MSI Working Paper Series](https://thearf-org-unified-admin.s3.amazonaws.com/MSI/2025/MSI_Report_25-116.pdf) (2025)
+1.  _Market Structure Mapping with Interpretable Visual Characteristics_ (with [Vineet Kumar](https://vineetkumars.github.io/)), [MSI Working Paper Series](https://thearf-org-unified-admin.s3.amazonaws.com/MSI/2025/MSI_Report_25-116.pdf) (2025)
 
 2.  _Customer Prototypicality and Segment-Level Personalization Effectiveness: Evidence from a Field Experiment_ (with [Raghuram Iyengar](https://marketing.wharton.upenn.edu/profile/riyengar/) and [Young-Hoon Park](https://business.cornell.edu/faculty-research/faculty/yp34/)), [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6139914) (2026)
    
